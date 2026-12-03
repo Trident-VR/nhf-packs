@@ -1,2 +1,2 @@
 version=1.9
-message=New packs, new prompts and a ballot you can move. Rejoin for the new version.
+message=v1.9 is here: new packs, new prompts and a ballot you can move.
