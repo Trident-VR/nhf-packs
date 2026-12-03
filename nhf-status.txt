@@ -1,2 +1,2 @@
-version=1.8
-message=Never Have I Ever and The Lounge are here! Rejoin for the new version.
+version=1.9
+message=New packs, new prompts and a ballot you can move. Rejoin for the new version.
