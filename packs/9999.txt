@@ -1,4 +1,4 @@
-name=Example pack
+name=Example pack1
 author=No Hard Feelings
 mature=0
 ---

@@ -1,3 +1,4 @@
+9999|Example pack1|No Hard Feelings|5|0|0
 1020|kiiba pack 2|kiiba|17|1|0
 1019|cafe game night|dom|34|1|0
 1018|birthday bash 2 (spicy)|swim|40|1|0
