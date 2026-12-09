@@ -1,2 +1,2 @@
-version=1.9
-message=v1.9 is here: new packs, new prompts and a ballot you can move.
+version=2.0
+message=v2.0 is here: bigger community packs and one pack board for every game.
