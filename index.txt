@@ -1,4 +1,3 @@
-9999|Example pack1|No Hard Feelings|5|0|0
 1020|kiiba pack 2|kiiba|17|1|0
 1019|cafe game night|dom|34|1|0
 1018|birthday bash 2 (spicy)|swim|40|1|0
@@ -13,5 +12,4 @@
 1008|The Andromeda Pack|Andro|10|1|0
 1007|Group chat|Ameila|12|1|0
 1006|DIB Games|ClickIsHere|23|0|0
-1003|Team Building & Leading1|ZyTheFoxxy|6|0|0
 1002|Everyday Choices|ZyTheFoxxy|5|1|0
