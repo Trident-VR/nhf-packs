@@ -1,2 +1,2 @@
-version=2.0
-message=v2.0 is here: bigger community packs and one pack board for every game.
+version=2.1
+message=v2.1 is here: press JOIN and you're in, your settings now save, and the world runs smoother on Quest.
