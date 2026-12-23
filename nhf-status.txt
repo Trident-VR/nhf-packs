@@ -1,2 +1,2 @@
 version=2.2
-message=v2.2 is here: 2,900 prompts, with six new packs each for No Hard Feelings and Never Have I Ever.
+message=v2.2 is here with new prompts and categories.
