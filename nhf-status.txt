@@ -1,2 +1,2 @@
-version=2.1
-message=v2.1 is here: press JOIN and you're in, your settings now save, and the world runs smoother on Quest.
+version=2.2
+message=v2.2 is here: 2,900 prompts, with six new packs each for No Hard Feelings and Never Have I Ever.
